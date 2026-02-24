@@ -2,7 +2,7 @@
 
 A beautiful, minimal system resource monitor dashboard for your terminal.
 
-![SysDash](assets/demo.png)
+![SysDash Demo](assets/demo.txt)
 
 ## Features
 
@@ -32,7 +32,7 @@ cargo run --release
 
 ```bash
 cd sysdash/python
-pip install psutil
+pip install psutil colorama
 python sysdash.py
 ```
 
@@ -61,6 +61,64 @@ r - Refresh
 Esc - Quit
 ```
 
+## Screenshots
+
+### Normal Usage
+![Screenshot 1](assets/demo.txt)
+
+```
+╔════════════════════════════════════════════════════════╗
+║                                                            ║
+║              🟢 SYSDASH                                    ║
+║              2026-02-24 12:45:00                            ║
+║                                                            ║
+╠════════════════════════════════════════════════════════╣
+║
+║ 📊 CPU USAGE
+║
+║   ████████████████████████████░░░░░░  67.3%
+║
+║ 💾 MEMORY USAGE
+║
+║   ██████████████░░░░░░░░░░░░░░░░░  45.2%
+║   8.24 GB / 18.23 GB
+║
+║ ℹ️  SYSTEM INFO
+║
+║   Running Processes: 234
+║   Current Time: 12:45:00
+║
+╚════════════════════════════════════════════════════════╝
+```
+
+### High Load
+![Screenshot 2](assets/screenshot1.txt)
+
+```
+╔════════════════════════════════════════════════════════╗
+║                                                            ║
+║              🟢 SYSDASH                                    ║
+║              2026-02-24 14:30:15                            ║
+║                                                            ║
+╠════════════════════════════════════════════════════════╣
+║
+║ 📊 CPU USAGE
+║
+║   ████████████████████████████████████  92.7%
+║
+║ 💾 MEMORY USAGE
+║
+║   ████████████████████████████████░░  78.4%
+║   14.31 GB / 18.23 GB
+║
+║ ℹ️  SYSTEM INFO
+║
+║   Running Processes: 312
+║   Current Time: 14:30:15
+║
+╚════════════════════════════════════════════════════════╝
+```
+
 ## Performance Comparison
 
 | Version | Binary Size | Memory Usage | Startup Time |
@@ -68,10 +126,6 @@ Esc - Quit
 | Rust | ~3 MB | 2-3 MB | ~0.01s |
 | Python | N/A | ~15 MB | ~0.1s |
 | PowerShell | N/A | ~20 MB | ~0.2s |
-
-## Screenshots
-
-![Screenshot 1](assets/screenshot1.png)
 
 ## Built With
 
